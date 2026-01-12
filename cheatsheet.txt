@@ -1,0 +1,14 @@
+pwd -> Print Working Directory (where am I?)
+ls || ll -> Display/List every file and folder inside current folder
+cd folder_name -> Change Directory
+cd .. -> Changes Directory up one level
+mkdir folder_name -> Makes a Directory
+touch file_name -> Create new file
+rm file_name -> Removes a file
+rm -r folder_name -> Removes a folder
+rm -rf folder_name -> Force removes a folder
+mv file_name folder_name -> Moves the file to the folder
+mv file_name new_filename -> Renames file
+code ./ -> Opens current folder in VSCode
+open . -> Opens the finder/file explorer at the current Directory
+open file_name -> Opens the file
